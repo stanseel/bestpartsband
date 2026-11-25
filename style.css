@@ -465,9 +465,8 @@ body.cart-open { overflow: hidden; }
 .signup .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .signup .btn-red:focus-visible { outline-color: var(--white); }
 .signup button:disabled { opacity: .6; cursor: default; transform: none; }
-.signup .signup-note { margin: 12px 0 0; font-size: .82rem; opacity: .7; }
 .signup-status { margin: 10px 0 0; font-size: .95rem; min-height: 1.4em; }
-.signup.sent .signup-row, .signup.sent .signup-note, .signup.sent > p:not(.signup-status) { display: none; }
+.signup.sent .signup-row, .signup.sent > p:not(.signup-status) { display: none; }
 .signup.sent .signup-status { font: 700 1.4rem/1.2 var(--head); letter-spacing: var(--kabel-tight); margin-top: 14px; }
 @media (max-width: 760px) {
   .countdown { justify-content: center; }
