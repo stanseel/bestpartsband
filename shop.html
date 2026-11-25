@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best Parts — Shop</title>
+<meta name="description" content="Tunnels and Mixed Feelings, de nieuwe plaat van Best Parts. Vinyl en merch.">
+<!-- Voorlopig niet in zoekmachines: haal deze regel weg zodra de site gevonden mag worden -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#08417b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Best Parts — Shop">
+<meta property="og:description" content="Tunnels and Mixed Feelings, the new record by Best Parts. Vinyl and merch.">
+<meta property="og:image" content="https://stanseel.github.io/bestpartsband/img/cover-front.jpg">
+<meta property="og:url" content="https://stanseel.github.io/bestpartsband/shop.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/NeueKabel-ExtraBold.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="fonts/BDOGrotesk-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a href="#" class="logo">Best<br>Parts</a>
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#plaat" data-i18n="nav.record">Listening corner</a>
+    <a href="#live">Live</a>
+    <div class="lang" role="group" aria-label="Taal" data-i18n-label="nav.lang">
+      <button type="button" data-lang="nl" aria-pressed="true">NL</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="cart-btn" type="button" aria-label="Winkelmandje openen" data-i18n-label="nav.cartOpen">
+      <span data-i18n="nav.cart">Mandje</span> <span class="cart-count">0</span>
+    </button>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO: lucht + hoes -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow" data-i18n="hero.eyebrow">BP003</p>
+      <h1>Tunnels and<br>Mixed Feelings</h1>
+      <p class="lead" data-i18n="hero.lead">Nieuwe songs, made in Gent. Op vinyl geperst, klaar om grijs te draaien. De vorige platen en ons Italiaans tour T-shirt zijn vanaf nu ook beschikbaar via de shop.</p>
+      <a href="#shop" class="btn btn-red" data-i18n="hero.cta">Naar de shop</a>
+    </div>
+    <div class="hero-art">
+      <button class="sleeve" type="button" aria-pressed="false" aria-label="Draai de hoes om" data-i18n-label="hero.flip">
+        <span class="sleeve-box">
+          <img class="sleeve-front" src="img/cover-front.jpg" width="1400" height="1400" fetchpriority="high" data-i18n-alt="hero.alt" alt="Hoes van Tunnels and Mixed Feelings: een rode trein rijdt door een blauwe berg die in de lucht zweeft">
+          <img class="sleeve-back" src="img/cover-back.jpg" width="1400" height="1400" data-i18n-alt="hero.altBack" alt="Achterkant van de hoes: een blauwe boog boven een woestijnweg, met de zes songtitels">
+          <img class="sleeve-spine" src="img/cover-spine.jpg" width="27" height="1400" alt="">
+          <span class="sleeve-open"></span><span class="sleeve-top"></span><span class="sleeve-bottom"></span>
+        </span>
+      </button>
+      <p class="sleeve-hint" data-i18n="hero.hint">Klik om de hoes te draaien</p>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="shop" id="shop">
+    <div class="shop-head">
+      <h2>Shop</h2>
+      <p data-i18n="shop.note">Verzending binnen België of gratis af te halen in Gent. Internationaal verzenden kan ook, de prijs hangt af van je land.</p>
+    </div>
+    <div id="products"></div>
+  </section>
+
+  <!-- DE PLAAT: rode binnenhoes -->
+  <section class="record" id="plaat">
+    <div class="record-text">
+      <h2 data-i18n="record.title">Listening corner</h2>
+      <ol class="tracks">
+        <li><span class="track-name">Satellites</span><button class="play" type="button" data-src="audio/preview-01-satellites.m4a" data-title="Satellites"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l11-6.5z"/><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button></li>
+        <li><span class="track-name">Trainride</span><button class="play" type="button" data-src="audio/preview-02-trainride.m4a" data-title="Trainride"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l11-6.5z"/><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button></li>
+        <li><span class="track-name">Between the Silence</span><button class="play" type="button" data-src="audio/preview-03-between-the-silence.m4a" data-title="Between the Silence"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l11-6.5z"/><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button></li>
+        <li><span class="track-name">Tiny Degree</span><button class="play" type="button" data-src="audio/preview-04-tiny-degree.m4a" data-title="Tiny Degree"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l11-6.5z"/><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button></li>
+        <li><span class="track-name">Ease my Mind</span><button class="play" type="button" data-src="audio/preview-05-ease-my-mind.m4a" data-title="Ease my Mind"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l11-6.5z"/><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button></li>
+        <li><span class="track-name">Regular Man</span><button class="play" type="button" data-src="audio/preview-06-regular-man.m4a" data-title="Regular Man"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l11-6.5z"/><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button></li>
+      </ol>
+      <p class="previews-note" data-i18n="record.previews">Klik op een nummer voor een fragment van 45 seconden.</p>
+      <p class="credits" data-i18n="record.credits">Geschreven en opgenomen door Hans Gruyaert, Stijn Anseel &amp; Bertrand Lafontaine. Mix door Pieterjan Coppejans in Robot Studios, mastering door Frederik Dejongh bij Jerboa Mastering.</p>
+    </div>
+    <div class="record-art">
+      <img src="img/drawings.jpg" width="960" height="900" loading="lazy" data-i18n-alt="record.alt" alt="Inkttekeningen uit de binnenhoes: een trein in een berg, een gitaarpedaal, boksers, een vliegtuig">
+    </div>
+  </section>
+
+  <!-- LIVE: gedane optredens -->
+  <section class="live" id="live">
+    <div class="live-head">
+      <h2>Live</h2>
+      <div class="live-stats"></div>
+    </div>
+    <div class="years" id="gigs"></div>
+    <p class="live-foot" data-i18n="live.foot">Ons volgende optreden staat op <a href="https://www.songkick.com/artists/10209042-best-parts">Songkick</a> en <a href="https://instagram.com/bestpartsband">Instagram</a>.</p>
+
+    <!-- BOEKEN: aanvraagformulier, verstuurd via booking.js -->
+    <div class="booking" id="boeken">
+      <div class="booking-text">
+        <h3 data-i18n="booking.title">Boek ons</h3>
+        <p data-i18n="booking.lead">Best Parts op je podium, festival of in je café? Laat weten waar en wanneer, dan nemen we snel contact op.</p>
+      </div>
+      <form class="booking-form" novalidate>
+        <label><span data-i18n="booking.name">Naam</span><input type="text" name="name" autocomplete="name" required></label>
+        <label><span data-i18n="booking.email">E-mailadres</span><input type="email" name="email" autocomplete="email" required></label>
+        <label class="wide"><span data-i18n="booking.when">Datum en plaats</span><input type="text" name="when"></label>
+        <label class="wide"><span data-i18n="booking.message">Bericht</span><textarea name="message" rows="4" required></textarea></label>
+        <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="booking-foot wide">
+          <button class="btn btn-ink" type="submit" data-i18n="booking.send">Verstuur aanvraag</button>
+          <p class="booking-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <a href="#" class="logo">Best<br>Parts</a>
+  <div>
+    <a href="https://instagram.com/bestpartsband">Instagram</a>
+    <a href="https://bestparts.bandcamp.com">Bandcamp</a>
+  </div>
+  <p>Made in Gent, Belgium.<br>A splendid time is guaranteed for all.<br><span data-i18n="foot.credit">Site door <a href="https://stans.be">stans.be</a></span></p>
+</footer>
+
+<!-- MANDJE -->
+<div class="scrim" hidden></div>
+<aside class="cart" aria-label="Winkelmandje" data-i18n-label="cart.label" aria-hidden="true" inert>
+  <div class="cart-head">
+    <h2 data-i18n="cart.title">Mandje</h2>
+    <button class="cart-close" type="button" aria-label="Sluiten" data-i18n-label="cart.close">×</button>
+  </div>
+  <ul class="cart-items"></ul>
+  <p class="cart-empty" data-i18n="cart.empty"><strong>Geen plaat te bespeuren.</strong>Het is hier nog muisstil.</p>
+  <div class="cart-foot">
+    <label class="delivery"><span data-i18n="cart.delivery">Levering</span>
+      <select class="delivery-select"></select>
+    </label>
+    <p class="pickup-note" data-i18n="cart.pickupNote" hidden>Na je bestelling spreken we via e-mail een moment af.</p>
+    <div class="row"><span data-i18n="cart.subtotal">Subtotaal</span><span class="subtotal">€ 0</span></div>
+    <div class="row muted"><span class="shipping-label">Verzending</span><span class="shipping">€ 0</span></div>
+    <div class="row total"><span data-i18n="cart.total">Totaal</span><span class="grand">€ 0</span></div>
+    <button class="btn btn-red btn-block checkout" type="button" data-i18n="cart.checkout">Afrekenen</button>
+    <p class="pay-note" data-i18n="cart.payNote">Betalen met Bancontact, je bankapp of kaart.</p>
+  </div>
+</aside>
+
+<dialog class="zoom"></dialog>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="i18n.js"></script>
+<script src="shop.js"></script>
+<script src="gigs.js"></script>
+<script src="player.js"></script>
+<script src="booking.js"></script>
+<script src="sleeve.js"></script>
+</body>
+</html>

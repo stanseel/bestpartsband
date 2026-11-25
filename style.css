@@ -436,6 +436,46 @@ body.cart-open { overflow: hidden; }
 }
 .toast.show { transform: translate(-50%, 0); opacity: 1; visibility: visible; }
 
+/* ---------- aftelpagina (index.html) ---------- */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.cd-hero .lead { margin-bottom: 32px; }
+.countdown { display: flex; gap: clamp(10px, 2vw, 20px); margin: 0 0 44px; }
+.countdown[hidden], .cd-open[hidden] { display: none; }
+.countdown div {
+  min-width: clamp(64px, 7vw, 96px); padding: 14px 10px 12px; text-align: center;
+  border: 1.5px solid rgba(255, 255, 255, .55); border-radius: 6px;
+}
+.countdown strong {
+  display: block; font: 800 clamp(2rem, 4vw, 3.4rem)/1 var(--head); letter-spacing: var(--kabel-tight);
+  font-variant-numeric: tabular-nums;
+}
+.countdown span { display: block; margin-top: 8px; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; opacity: .8; }
+.cd-open { margin: 0 0 44px; }
+.cd-open p { font: 800 clamp(1.6rem, 3vw, 2.2rem)/1.05 var(--head); letter-spacing: var(--kabel-tight); margin: 0 0 20px; }
+
+.signup { max-width: 520px; padding-top: 28px; border-top: 2px solid var(--white); }
+.signup h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.signup > p { margin: 10px 0 18px; line-height: 1.5; opacity: .92; }
+.signup-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.signup input[type="email"] {
+  flex: 1 1 220px; min-width: 0; font: 400 1rem var(--body); color: var(--white);
+  background: transparent; border: 1.5px solid rgba(255, 255, 255, .55); border-radius: 999px; padding: 14px 20px;
+}
+.signup input::placeholder { color: rgba(255, 255, 255, .6); }
+.signup input:focus-visible { outline: 2.5px solid var(--white); outline-offset: 1px; border-color: var(--white); }
+.signup .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.signup .btn-red:focus-visible { outline-color: var(--white); }
+.signup button:disabled { opacity: .6; cursor: default; transform: none; }
+.signup .signup-note { margin: 12px 0 0; font-size: .82rem; opacity: .7; }
+.signup-status { margin: 10px 0 0; font-size: .95rem; min-height: 1.4em; }
+.signup.sent .signup-row, .signup.sent .signup-note, .signup.sent > p:not(.signup-status) { display: none; }
+.signup.sent .signup-status { font: 700 1.4rem/1.2 var(--head); letter-spacing: var(--kabel-tight); margin-top: 14px; }
+@media (max-width: 760px) {
+  .countdown { justify-content: center; }
+  .signup { margin: 0 auto; text-align: center; }
+  .signup-row { justify-content: center; }
+}
+
 /* ---------- responsive ---------- */
 @media (max-width: 1080px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
