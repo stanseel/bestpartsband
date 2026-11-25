@@ -79,6 +79,7 @@ const STRINGS = {
     "cd.signupTitle": "Laat je e-mailadres achter",
     "cd.signupLead": "Zo kunnen we je op de hoogte houden.",
     "cd.email": "E-mailadres",
+    "cd.placeholder": "naam@voorbeeld.be",
     "cd.send": "Verstuur",
     "cd.sending": "Bezig met versturen…",
     "cd.missing": "Vul een geldig e-mailadres in.",
@@ -163,6 +164,7 @@ const STRINGS = {
     "cd.signupTitle": "Leave your email",
     "cd.signupLead": "That way we can keep you posted.",
     "cd.email": "Email address",
+    "cd.placeholder": "name@example.com",
     "cd.send": "Send",
     "cd.sending": "Sending…",
     "cd.missing": "Please enter a valid email address.",
@@ -187,6 +189,7 @@ const I18N = (() => {
     document.querySelector('meta[name="description"]').content = t("meta.description");
     document.querySelectorAll("[data-i18n]").forEach((el) => (el.innerHTML = t(el.dataset.i18n)));
     document.querySelectorAll("[data-i18n-alt]").forEach((el) => (el.alt = t(el.dataset.i18nAlt)));
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => (el.placeholder = t(el.dataset.i18nPlaceholder)));
     document.querySelectorAll("[data-i18n-label]").forEach((el) => el.setAttribute("aria-label", t(el.dataset.i18nLabel)));
     document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
   }
