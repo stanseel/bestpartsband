@@ -438,8 +438,7 @@ body.cart-open { overflow: hidden; }
 
 /* ---------- aftelpagina (index.html) ---------- */
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.cd-hero .lead { margin-bottom: 32px; }
-.countdown { display: flex; gap: clamp(10px, 2vw, 20px); margin: 0 0 44px; }
+.countdown { display: flex; gap: clamp(10px, 2vw, 20px); margin: 36px 0 44px; }
 .countdown[hidden], .cd-open[hidden] { display: none; }
 .countdown div {
   min-width: clamp(64px, 7vw, 96px); padding: 14px 10px 12px; text-align: center;
@@ -450,7 +449,7 @@ body.cart-open { overflow: hidden; }
   font-variant-numeric: tabular-nums;
 }
 .countdown span { display: block; margin-top: 8px; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; opacity: .8; }
-.cd-open { margin: 0 0 44px; }
+.cd-open { margin: 36px 0 44px; }
 .cd-open p { font: 800 clamp(1.6rem, 3vw, 2.2rem)/1.05 var(--head); letter-spacing: var(--kabel-tight); margin: 0 0 20px; }
 
 .signup { max-width: 520px; padding-top: 28px; border-top: 2px solid var(--white); }
