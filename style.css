@@ -438,6 +438,13 @@ body.cart-open { overflow: hidden; }
 
 /* ---------- aftelpagina (index.html) ---------- */
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* zonder hoes: alles in één gecentreerde kolom */
+.cd-page { background: var(--sky-low); }
+.cd-hero { grid-template-columns: 1fr; justify-items: center; align-content: center; text-align: center; min-height: 100vh; min-height: 100svh !important; }
+.cd-hero h1 { font-size: clamp(3rem, 9vw, 8.5rem); }
+.cd-hero .countdown { justify-content: center; }
+.cd-hero .signup { margin: 0 auto; }
+.cd-hero .signup-row { justify-content: center; }
 .countdown { display: flex; gap: clamp(10px, 2vw, 20px); margin: 36px 0 44px; }
 .countdown[hidden], .cd-open[hidden] { display: none; }
 .countdown div {
