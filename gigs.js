@@ -17,7 +17,7 @@ const GIGS = [
   ["2025-04-19", "Cantine Polvanera", "Bari", "IT"],
   ["2025-04-16", "Efesto", "Bologna", "IT"],
   ["2025-03-13", "", { nl: "Gent", en: "Ghent" }, "BE"],
-  ["2024-12-11", "Pilar", { nl: "Brussel", en: "Brussels" }, "BE"],
+  ["2024-12-11", "Pilar", { nl: "Brussel", en: "Brussels" }, "BE", { nl: "met Mauro Pawlowski", en: "with Mauro Pawlowski" }],
   ["2024-06-01", "'t Kruisken", "Belsele", "BE"],
   ["2023-10-14", "Café De Afzakkerij", "Veghel", "NL"],
   ["2023-05-11", "Birg", { nl: "Gent", en: "Ghent" }, "BE"],
