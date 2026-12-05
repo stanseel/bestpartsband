@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best Parts — Tunnels and Mixed Feelings · Pers</title>
+<meta name="description" content="Persinfo bij Tunnels and Mixed Feelings, het derde album van Best Parts. Release 19 februari 2027, single Trainride op 8 januari 2027.">
+<!-- Perspagina: nergens op de site gelinkt en niet in zoekmachines, enkel via de rechtstreekse link -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#08417b">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Best Parts — Tunnels and Mixed Feelings (pers)">
+<meta property="og:description" content="Nieuw album op 19 februari 2027. Single Trainride op 8 januari 2027.">
+<meta property="og:image" content="https://stanseel.github.io/bestpartsband/img/cover-front.jpg">
+<meta property="og:url" content="https://stanseel.github.io/bestpartsband/pers/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fonts/NeueKabel-ExtraBold.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="../fonts/BDOGrotesk-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<style>
+  /* style.css laadt de lettertypes relatief tegenover zichzelf, dus die werken ook vanuit /pers/ */
+  .pers-tag { font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+
+  /* knop met enkel een rand, op lucht (wit) of op rood (zwart) */
+  .btn-line { background: transparent; color: currentColor; box-shadow: inset 0 0 0 1.5px currentColor; }
+  .btn-line:hover { background: rgba(255, 255, 255, .12); }
+  .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero .btns { margin-top: 0; }
+  .hero .btn-line:focus-visible { outline-color: var(--white); }
+
+  /* single: rode binnenhoes, zoals de Listening corner */
+  .single .eyebrow { opacity: .85; }
+  .single h2 { margin-bottom: 28px; }
+  .single-text p.body { max-width: 52ch; line-height: 1.6; font-size: 1.05rem; margin: 0 0 32px; }
+  .single .btn-line:hover { background: rgba(0, 0, 0, .08); }
+  .single .btn:focus-visible { outline-color: var(--ink); }
+
+  /* over de plaat */
+  .about {
+    display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(32px, 6vw, 96px);
+    padding: clamp(64px, 9vw, 120px) var(--gutter);
+  }
+  .about h2 { font-size: clamp(3rem, 7vw, 5.5rem); color: var(--red); }
+  .about p { line-height: 1.65; font-size: 1.05rem; margin: 0 0 1.2em; max-width: 60ch; }
+  .about p:last-child { margin-bottom: 0; }
+
+  /* live in Gent */
+  .live-gent { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(20px, 4vw, 48px); }
+  .live-gent div { border-top: 2px solid var(--white); padding-top: 18px; }
+  .live-gent time { display: block; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+  .live-gent strong { display: block; font: 800 clamp(1.8rem, 3.6vw, 2.8rem)/1 var(--head); letter-spacing: var(--kabel-tight); margin: 10px 0 8px; }
+  .live-gent a { text-underline-offset: 3px; }
+
+  /* luisteren en persmap */
+  .listen {
+    padding: clamp(64px, 9vw, 120px) var(--gutter);
+    display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(32px, 6vw, 96px); align-items: start;
+  }
+  .listen h2 { font-size: clamp(2.4rem, 5vw, 4rem); }
+  .listen p { line-height: 1.6; font-size: 1.05rem; margin: 0 0 28px; max-width: 52ch; }
+  .listen .btn-line:hover { background: rgba(0, 0, 0, .06); }
+
+  /* contact: donkere footer met vier kolommen */
+  .contact {
+    background: var(--ink); color: var(--white);
+    padding: clamp(56px, 7vw, 88px) var(--gutter) 40px;
+  }
+  .contact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  .contact h3 { font: 600 .8rem var(--body); letter-spacing: .08em; text-transform: uppercase; opacity: .6; margin-bottom: 12px; }
+  .contact ul { list-style: none; margin: 0; padding: 0; line-height: 1.8; }
+  .contact a { text-underline-offset: 3px; }
+  .contact a:hover { text-decoration-thickness: 2px; }
+  .contact-foot {
+    display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap;
+    margin-top: clamp(48px, 6vw, 72px); padding-top: 28px; border-top: 1px solid rgba(255, 255, 255, .25);
+    font-size: .92rem;
+  }
+  .contact-foot p { margin: 0; opacity: .7; line-height: 1.5; }
+
+  @media (max-width: 900px) {
+    .contact-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 760px) {
+    .hero .btns { justify-content: center; }
+    .about, .listen { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) {
+    .live-gent, .contact-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <span class="logo">Best<br>Parts</span>
+  <span class="pers-tag">Persinfo</span>
+</header>
+
+<main>
+  <!-- ALBUM -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Nieuw album · vrijdag 19 februari 2027</p>
+      <h1>Tunnels and<br>Mixed Feelings</h1>
+      <p class="lead">Het derde album van de Gentse indieband Best Parts. Single <strong>Trainride</strong> verschijnt al op vrijdag 8 januari 2027.</p>
+      <div class="btns">
+        <a class="btn btn-red" href="https://soundcloud.com/bestpartsband/sets/tunnels-and-mixed-feelings/s-QgvGkmalvLi">Beluister het album</a>
+        <!-- PERSMAP: zet hier de link naar de zip -->
+        <a class="btn btn-line" href="#persmap">Persmap</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <button class="sleeve" type="button" aria-pressed="false" aria-label="Draai de hoes om">
+        <span class="sleeve-box">
+          <img class="sleeve-front" src="../img/cover-front.jpg" width="1400" height="1400" fetchpriority="high" alt="Hoes van Tunnels and Mixed Feelings: een rode trein rijdt door een blauwe berg die in de lucht zweeft">
+          <img class="sleeve-back" src="../img/cover-back.jpg" width="1400" height="1400" alt="Achterkant van de hoes: een blauwe boog boven een woestijnweg, met de zes songtitels">
+          <img class="sleeve-spine" src="../img/cover-spine.jpg" width="27" height="1400" alt="">
+          <span class="sleeve-open"></span><span class="sleeve-top"></span><span class="sleeve-bottom"></span>
+        </span>
+      </button>
+      <p class="sleeve-hint">Klik om de hoes te draaien</p>
+    </div>
+  </section>
+
+  <!-- SINGLE -->
+  <section class="record single">
+    <div class="single-text">
+      <p class="eyebrow">Nieuwe single · release vrijdag 8 januari 2027</p>
+      <h2>Trainride</h2>
+      <p class="body">Een elektronische drumbeat die zo uit een nummer van Suicide had kunnen komen, zet de trein in beweging. Maar al snel wordt hij omgeleid naar een ander spoor, richting loepzuivere eightiesgitaren en de weidse rocklandschappen van Bruce Springsteen en The War on Drugs. Het nummer balanceert voortdurend tussen ingetogen spanning en uitbundigheid, als een trein op een smalle spoorwegbrug, zonder ook maar één keer in het ravijn der rockclichés te belanden.</p>
+      <div class="btns">
+        <!-- WAV: zet hier de downloadlink (bv. Dropbox of WeTransfer); wav-bestanden gaan niet op GitHub -->
+        <a class="btn btn-ink" href="#wav">Download in hoge resolutie (WAV)</a>
+        <a class="btn btn-line" href="https://soundcloud.com/bestpartsband/sets/tunnels-and-mixed-feelings/s-QgvGkmalvLi">Beluister</a>
+      </div>
+    </div>
+    <div class="record-art">
+      <img src="../img/drawings.jpg" width="960" height="900" loading="lazy" alt="Inkttekeningen uit de binnenhoes: een trein in een berg, een gitaarpedaal, boksers, een vliegtuig">
+    </div>
+  </section>
+
+  <!-- OVER DE PLAAT -->
+  <section class="about">
+    <h2>Over de plaat</h2>
+    <div>
+      <p>Best Parts maakt warme, melancholische indie met spaarzame arrangementen, aanstekelijke grooves en loepzuivere gitaarlijnen, ergens tussen Spain, Dire Straits, Tom Petty en Midlake. Hans Gruyaert, Stijn Anseel, Bertrand Lafontaine en Tomas De Soete kennen elkaar al decennialang. Hun muzikale keuken staat op de zolder van een oude schuur buiten Gent, waar niets overhaast geserveerd wordt.</p>
+      <p>Na het debuut <em>Best Parts</em> (2022) en <em>Montana</em> (2024) volgt <em>Tunnels and Mixed Feelings</em>: zes nummers vol onverwachte akkoordwissels, subtiele synthlijnen, breed uitwaaierende gitaren en psychedelische folk. Gemixt door Pieterjan Coppejans (Eefje de Visser, Sylvie Kreusch) in de Gentse Robot Studios, gemasterd door Frederik Dejongh (Jerboa).</p>
+    </div>
+  </section>
+
+  <!-- LIVE IN GENT -->
+  <section class="live">
+    <div class="live-head">
+      <h2>Live in Gent</h2>
+    </div>
+    <div class="live-gent">
+      <div>
+        <time datetime="2027-02-18">do 18 februari</time>
+        <strong>Previewluistersessie</strong>
+        <!-- GOLD LISTENING BAR: link aanvullen -->
+        <a href="#gold">Gold Listening Bar</a>
+      </div>
+      <div>
+        <time datetime="2027-02-20">za 20 februari</time>
+        <strong>Releaseshow</strong>
+        <!-- MUSIC MANIA: link aanvullen -->
+        <a href="#musicmania">Music Mania</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LUISTEREN EN PERSMAP -->
+  <section class="listen" id="persmap">
+    <h2>Beluister de plaat</h2>
+    <div>
+      <p>Benieuwd naar de rest? De hele plaat kan je hieronder al beluisteren. Mocht je erover willen schrijven, dan vinden we het fijn als dat pas rond de release op 19 februari verschijnt. En Trainride? Die mag je uiteraard meteen draaien 😉</p>
+      <div class="btns">
+        <a class="btn btn-red" href="https://soundcloud.com/bestpartsband/sets/tunnels-and-mixed-feelings/s-QgvGkmalvLi">Beluister het album (privé)</a>
+        <!-- PERSMAP: zet hier de link naar de zip -->
+        <a class="btn btn-line" href="#persmap">Persmap</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact">
+  <div class="contact-grid">
+    <div>
+      <h3>Boekingen</h3>
+      <ul>
+        <!-- RANDOM BOOKINGS: link aanvullen -->
+        <li><a href="#random">Random Bookings</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contact band</h3>
+      <!-- het adres wordt pas in de browser samengesteld, zodat spamrobots het niet uit de broncode plukken -->
+      <ul><li><a class="mail" data-u="hansgruyaert" data-d="telenet.be" href="#">Hans Gruyaert</a></li></ul>
+    </div>
+    <div>
+      <h3>Concerten</h3>
+      <ul><li><a href="https://www.songkick.com/artists/10209042-best-parts">Songkick</a></li></ul>
+    </div>
+    <div>
+      <h3>Volg Best Parts</h3>
+      <ul>
+        <li><a href="https://instagram.com/bestpartsband">Instagram</a></li>
+        <!-- SPOTIFY en YOUTUBE: links aanvullen -->
+        <li><a href="#spotify">Spotify</a></li>
+        <li><a href="#youtube">YouTube</a></li>
+        <li><a href="../shop.html">Webshop</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="contact-foot">
+    <span class="logo">Best<br>Parts</span>
+    <p>Made in Gent, Belgium.<br>Site door <a href="https://stans.be">stans.be</a></p>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll(".mail").forEach((a) => {
+    const adres = a.dataset.u + "@" + a.dataset.d;
+    a.href = "mailto:" + adres;
+    a.textContent = adres;
+  });
+</script>
+<script src="../sleeve.js"></script>
+</body>
+</html>
