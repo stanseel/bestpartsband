@@ -85,6 +85,35 @@ const STRINGS = {
     "cd.missing": "Vul een geldig e-mailadres in.",
     "cd.thanks": "Genoteerd! Je hoort van ons zodra de shop opengaat.",
     "cd.error": "Versturen lukte niet. Probeer het later opnieuw of stuur ons een bericht via Instagram.",
+    // perspagina
+    "pers.meta": "Persinfo bij Tunnels and Mixed Feelings, het derde album van Best Parts. Release 19 februari 2027, single Trainride op 8 januari 2027.",
+    "pers.tag": "Persinfo",
+    "pers.eyebrow": "Nieuw album · vrijdag 19 februari 2027",
+    "pers.lead": "Het derde album van de Gentse indieband Best Parts. Single <strong>Trainride</strong> verschijnt al op vrijdag 8 januari 2027.",
+    "pers.listen": "Beluister het album",
+    "pers.kit": "Persmap",
+    "pers.singleEyebrow": "Nieuwe single · release vrijdag 8 januari 2027",
+    "pers.singleBody": "Een elektronische drumbeat die zo uit een nummer van Suicide had kunnen komen, zet de trein in beweging. Maar al snel wordt hij omgeleid naar een ander spoor, richting loepzuivere eightiesgitaren en de weidse rocklandschappen van Bruce Springsteen en The War on Drugs. Het nummer balanceert voortdurend tussen ingetogen spanning en uitbundigheid, als een trein op een smalle spoorwegbrug, zonder ook maar één keer in het ravijn der rockclichés te belanden.",
+    "pers.wav": "Download in hoge resolutie (WAV)",
+    "pers.play": "Speel Trainride (radio edit)",
+    "pers.pause": "Pauzeer",
+    "pers.seek": "Positie in het nummer",
+    "pers.singleAlt": "Hoes van de single Trainride: een vrouw in een rode rok wacht op een perron aan zee onder een zwarte sterrenhemel, naast een rood-wit gestreepte paal",
+    "pers.aboutTitle": "Over de plaat",
+    "pers.about1": "Best Parts maakt warme, melancholische indie met spaarzame arrangementen, aanstekelijke grooves en loepzuivere gitaarlijnen, ergens tussen Spain, Dire Straits, Tom Petty en Midlake. Hans Gruyaert, Stijn Anseel, Bertrand Lafontaine en Tomas De Soete kennen elkaar al decennialang. Hun muzikale keuken staat op de zolder van een oude schuur buiten Gent, waar niets overhaast geserveerd wordt.",
+    "pers.about2": "Na het debuut <em>Best Parts</em> (2022) en <em>Montana</em> (2024) volgt <em>Tunnels and Mixed Feelings</em>: zes nummers vol onverwachte akkoordwissels, subtiele synthlijnen, breed uitwaaierende gitaren en psychedelische folk. Gemixt door Pieterjan Coppejans (Eefje de Visser, Sylvie Kreusch) in de Gentse Robot Studios, gemasterd door Frederik Dejongh (Jerboa).",
+    "pers.liveTitle": "Live in Gent",
+    "pers.date1": "do 18 februari",
+    "pers.gig1": "Previewluistersessie",
+    "pers.date2": "za 20 februari",
+    "pers.gig2": "Releaseshow",
+    "pers.listenTitle": "Beluister de plaat",
+    "pers.listenBody": "Benieuwd naar de rest? De hele plaat kan je hieronder al beluisteren. Mocht je erover willen schrijven, dan vinden we het fijn als dat pas rond de release op 19 februari verschijnt. En Trainride? Die mag je uiteraard meteen draaien 😉",
+    "pers.listenPrivate": "Beluister het album (privé)",
+    "pers.booking": "Boekingen",
+    "pers.contact": "Contact band",
+    "pers.gigs": "Concerten",
+    "pers.follow": "Volg Best Parts",
   },
   en: {
     "meta.description": "Tunnels and Mixed Feelings, the new record by Best Parts. Vinyl and merch.",
@@ -170,6 +199,35 @@ const STRINGS = {
     "cd.missing": "Please enter a valid email address.",
     "cd.thanks": "Got it! You'll hear from us as soon as the shop opens.",
     "cd.error": "Sending failed. Please try again later or message us on Instagram.",
+    // perspagina
+    "pers.meta": "Press info for Tunnels and Mixed Feelings, the third album by Best Parts. Out 19 February 2027, single Trainride on 8 January 2027.",
+    "pers.tag": "Press info",
+    "pers.eyebrow": "New album · Friday 19 February 2027",
+    "pers.lead": "The third album by Ghent indie band Best Parts. The single <strong>Trainride</strong> comes out first, on Friday 8 January 2027.",
+    "pers.listen": "Listen to the album",
+    "pers.kit": "Press kit",
+    "pers.singleEyebrow": "New single · out Friday 8 January 2027",
+    "pers.singleBody": "An electronic drum beat that could have come straight out of a Suicide song sets the train in motion. But it soon gets diverted onto another track, towards crystal-clear eighties guitars and the wide-open rock landscapes of Bruce Springsteen and The War on Drugs. The song keeps balancing between restrained tension and exuberance, like a train on a narrow railway bridge, without ever once plunging into the ravine of rock clichés.",
+    "pers.wav": "Download in high resolution (WAV)",
+    "pers.play": "Play Trainride (radio edit)",
+    "pers.pause": "Pause",
+    "pers.seek": "Position in the song",
+    "pers.singleAlt": "Cover of the single Trainride: a woman in a red skirt waits on a seaside platform under a black starry sky, next to a red-and-white striped pole",
+    "pers.aboutTitle": "About the record",
+    "pers.about1": "Best Parts make warm, melancholic indie with sparse arrangements, catchy grooves and crystal-clear guitar lines, somewhere between Spain, Dire Straits, Tom Petty and Midlake. Hans Gruyaert, Stijn Anseel, Bertrand Lafontaine and Tomas De Soete have known each other for decades. Their musical kitchen is in the attic of an old barn outside Ghent, where nothing is served in a hurry.",
+    "pers.about2": "After the debut <em>Best Parts</em> (2022) and <em>Montana</em> (2024) comes <em>Tunnels and Mixed Feelings</em>: six songs full of unexpected chord changes, subtle synth lines, sweeping guitars and psychedelic folk. Mixed by Pieterjan Coppejans (Eefje de Visser, Sylvie Kreusch) at Robot Studios in Ghent, mastered by Frederik Dejongh (Jerboa).",
+    "pers.liveTitle": "Live in Ghent",
+    "pers.date1": "Thu 18 February",
+    "pers.gig1": "Preview listening session",
+    "pers.date2": "Sat 20 February",
+    "pers.gig2": "Release show",
+    "pers.listenTitle": "Listen to the record",
+    "pers.listenBody": "Curious about the rest? You can already listen to the whole record below. If you'd like to write about it, we'd appreciate it if your piece appears around the release on 19 February. And Trainride? Feel free to play that one right away 😉",
+    "pers.listenPrivate": "Listen to the album (private)",
+    "pers.booking": "Bookings",
+    "pers.contact": "Band contact",
+    "pers.gigs": "Concerts",
+    "pers.follow": "Follow Best Parts",
   },
 };
 
@@ -186,7 +244,8 @@ const I18N = (() => {
 
   function apply() {
     document.documentElement.lang = lang;
-    document.querySelector('meta[name="description"]').content = t("meta.description");
+    const meta = document.querySelector('meta[name="description"]');
+    meta.content = t(meta.dataset.i18n || "meta.description");
     document.querySelectorAll("[data-i18n]").forEach((el) => (el.innerHTML = t(el.dataset.i18n)));
     document.querySelectorAll("[data-i18n-alt]").forEach((el) => (el.alt = t(el.dataset.i18nAlt)));
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => (el.placeholder = t(el.dataset.i18nPlaceholder)));
