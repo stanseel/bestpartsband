@@ -35,6 +35,9 @@
   .single-text p.body { max-width: 52ch; line-height: 1.6; font-size: 1.05rem; margin: 0 0 32px; }
   .single .btn-line:hover { background: rgba(0, 0, 0, .08); }
   .single .btn:focus-visible { outline-color: var(--ink); }
+  .listen-btn { font-family: var(--body); position: relative; overflow: hidden; }
+  /* zwarte balk onderaan de knop toont hoe ver het nummer is */
+  .listen-btn::after { content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: calc(var(--p, 0) * 100%); background: var(--ink); }
   .single-cover { width: 100%; max-width: 640px; margin-left: auto; box-shadow: 0 30px 50px -20px rgba(60, 0, 10, .55); }
 
   /* over de plaat */
@@ -130,9 +133,10 @@
       <h2>Trainride</h2>
       <p class="body">Een elektronische drumbeat die zo uit een nummer van Suicide had kunnen komen, zet de trein in beweging. Maar al snel wordt hij omgeleid naar een ander spoor, richting loepzuivere eightiesgitaren en de weidse rocklandschappen van Bruce Springsteen en The War on Drugs. Het nummer balanceert voortdurend tussen ingetogen spanning en uitbundigheid, als een trein op een smalle spoorwegbrug, zonder ook maar één keer in het ravijn der rockclichés te belanden.</p>
       <div class="btns">
-        <!-- WAV: zet hier de downloadlink (bv. Dropbox of WeTransfer); wav-bestanden gaan niet op GitHub -->
-        <a class="btn btn-ink" href="#wav">Download in hoge resolutie (WAV)</a>
-        <a class="btn btn-line" href="https://soundcloud.com/bestpartsband/sets/tunnels-and-mixed-feelings/s-QgvGkmalvLi">Beluister</a>
+        <a class="btn btn-ink" href="https://drive.google.com/file/d/1kPIMuyHNPDPIGCDFbd3UF4Yd14jTqKU0/view?usp=drive_link">Download in hoge resolutie (WAV)</a>
+        <!-- speelt de radio edit af op de pagina zelf -->
+        <button class="btn btn-line listen-btn" type="button" aria-pressed="false">Beluister</button>
+        <audio class="single-audio" src="../audio/trainride-radio-edit.mp3" preload="none"></audio>
       </div>
     </div>
     <div class="record-art">
@@ -224,6 +228,19 @@
     a.href = "mailto:" + adres;
     a.textContent = adres;
   });
+</script>
+<script>
+  // Beluister: de radio edit van Trainride afspelen en pauzeren
+  (() => {
+    const btn = document.querySelector(".listen-btn");
+    const audio = document.querySelector(".single-audio");
+    const label = (playing) => { btn.textContent = playing ? "Pauzeer" : "Beluister"; btn.setAttribute("aria-pressed", playing); };
+    btn.addEventListener("click", () => (audio.paused ? audio.play() : audio.pause()));
+    audio.addEventListener("play", () => label(true));
+    audio.addEventListener("pause", () => label(false));
+    audio.addEventListener("ended", () => { audio.currentTime = 0; btn.style.setProperty("--p", 0); });
+    audio.addEventListener("timeupdate", () => btn.style.setProperty("--p", audio.currentTime / audio.duration || 0));
+  })();
 </script>
 <script src="../sleeve.js"></script>
 </body>
